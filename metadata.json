@@ -1,0 +1,6 @@
+{
+  "name": "Mahakila Bumi Energi",
+  "description": "Website company profile resmi Mahakila Bumi Energi — perusahaan perdagangan dan solusi pasokan BBM industri terkoordinasi di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
